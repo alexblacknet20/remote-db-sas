@@ -1,0 +1,152 @@
+.product-table {
+  margin-top: 24px;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table-header {
+  display: flex;
+  background-color: #fafafa;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.header-cell {
+  padding: 12px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #333333;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.table-body {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.table-row {
+  display: flex;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background-color 0.2s ease;
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+.table-row:hover {
+  background-color: #fafafa;
+}
+
+.table-row.kept-row {
+  background-color: #f0fff0;
+}
+
+.table-row.kept-row:hover {
+  background-color: #e8f8e8;
+}
+
+.table-cell {
+  padding: 14px 16px;
+  font-size: 14px;
+  color: #000000;
+  display: flex;
+  align-items: center;
+}
+
+/* Keep column */
+.keep-cell {
+  width: 60px;
+  flex-shrink: 0;
+  justify-content: center;
+}
+
+.keep-checkbox {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.keep-checkbox input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.checkmark {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #333;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.keep-checkbox input:checked ~ .checkmark {
+  background-color: #333;
+}
+
+.keep-checkbox input:checked ~ .checkmark::after {
+  content: '✓';
+  color: white;
+  font-size: 14px;
+}
+
+/* Column widths */
+.code-cell {
+  width: 100px;
+  flex-shrink: 0;
+}
+
+.name-cell {
+  width: 150px;
+  flex-shrink: 0;
+}
+
+.name-en-cell {
+  width: 150px;
+  flex-shrink: 0;
+}
+
+.price-cell {
+  width: 100px;
+  flex-shrink: 0;
+}
+
+.picture-cell {
+  width: 100px;
+  flex-shrink: 0;
+}
+
+.actions-cell {
+  flex: 1;
+  min-width: 80px;
+}
+
+.product-image {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.image-placeholder {
+  width: 60px;
+  height: 60px;
+  background-color: #e8e8e8;
+  border-radius: 8px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.load-more-container {
+  padding: 20px;
+  text-align: center;
+  border-top: 1px solid #f0f0f0;
+}

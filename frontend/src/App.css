@@ -1,0 +1,69 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 24px 32px;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #ffffff;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 800px;
+  margin-bottom: 8px;
+}
+
+.app-main {
+  max-width: 800px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 48px 24px;
+  color: #666666;
+  font-size: 15px;
+}
+
+.empty-state p {
+  margin: 0;
+}
+
+.api-status {
+  text-align: center;
+  padding: 12px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: #666666;
+}
+
+.kept-info {
+  background-color: #f0fff0;
+  border: 1px solid #90ee90;
+  border-radius: 8px;
+  padding: 8px 16px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: #006400;
+}

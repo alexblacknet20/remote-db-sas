@@ -1,0 +1,35 @@
+.btn {
+  background-color: #ffffff;
+  border: 1px solid #000000;
+  border-radius: 12px;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #f8f8f8;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-primary {
+  font-size: 18px;
+  padding: 10px 24px;
+}
+
+.btn-small {
+  font-size: 13px;
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+
+.btn-centered {
+  display: block;
+  margin: 0 auto;
+}

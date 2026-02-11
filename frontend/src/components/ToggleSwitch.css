@@ -1,0 +1,47 @@
+.toggle-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.toggle-label {
+  font-size: 18px;
+  font-weight: 400;
+  color: #000000;
+  cursor: pointer;
+  transition: font-weight 0.2s ease;
+  user-select: none;
+}
+
+.toggle-label.active {
+  font-weight: 600;
+}
+
+.toggle-switch {
+  width: 48px;
+  height: 26px;
+  border: 1.5px solid #454545;
+  border-radius: 13px;
+  position: relative;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.toggle-switch:hover {
+  border-color: #333333;
+}
+
+.toggle-slider {
+  width: 20px;
+  height: 20px;
+  background-color: #737373;
+  border-radius: 50%;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: left 0.2s ease;
+}
+
+.toggle-slider.right {
+  left: 24px;
+}
